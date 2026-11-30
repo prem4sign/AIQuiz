@@ -307,3 +307,66 @@ footer { border-top-color: rgba(216, 238, 234, .1); color: #798b89; }
   .topbar-right { font-size: 6px; }
   .fresh-button { margin-left: 0; width: 100%; }
 }
+
+/* Neutral graphite palette: keep the gold quiz accents, remove blue-violet tones. */
+:root { --paper: rgba(34, 34, 34, .9); }
+body {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(112, 112, 112, .32), transparent 54%),
+    radial-gradient(ellipse at 4% 70%, rgba(69, 69, 69, .34), transparent 45%),
+    radial-gradient(ellipse at 96% 75%, rgba(51, 51, 51, .42), transparent 46%),
+    #101010;
+}
+body::before {
+  background-image: linear-gradient(rgba(220, 220, 220, .025) 1px, transparent 1px), linear-gradient(90deg, rgba(220, 220, 220, .025) 1px, transparent 1px);
+}
+.topbar { background: rgba(15, 15, 15, .76); border-bottom-color: rgba(220, 220, 220, .1); }
+.exit-replay { color: #dedede; border-color: rgba(220, 220, 220, .28); background: rgba(220, 220, 220, .06); }
+.session-label, .progress-label, .question-meta, .meta-period, .complete-note, .key-hint, .text-button { color: #c0c0c0; }
+.progress-slash, .period-dot { color: #777; }
+.progress-track { background: rgba(235, 235, 235, .16); }
+.workspace {
+  border-color: rgba(225, 195, 106, .5);
+  background: linear-gradient(145deg, rgba(50, 50, 50, .94), rgba(25, 25, 25, .97));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .11), inset 0 -1px 0 rgba(255, 255, 255, .025), 0 28px 80px rgba(0, 0, 0, .45), 0 0 45px rgba(200, 200, 200, .055);
+}
+.workspace::before, .fresh-card::before { background: linear-gradient(118deg, rgba(255, 255, 255, .075), transparent 28%, transparent 72%, rgba(255, 255, 255, .025)); }
+.question-text { color: #f2f2f2; }
+.option {
+  background: linear-gradient(110deg, rgba(25, 25, 25, .98), rgba(42, 42, 42, .98));
+  color: #ededed;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .09), 0 0 12px rgba(0, 0, 0, .2);
+}
+.option:hover:not(:disabled) { background: linear-gradient(110deg, #414141, #303030); }
+.option.selected { background: linear-gradient(110deg, #785c1a, #514016); }
+.option.correct { background: linear-gradient(110deg, #28613d, #1c4930); }
+.option.incorrect { background: linear-gradient(110deg, #71373d, #4f292f); }
+.feedback { background: linear-gradient(130deg, rgba(82, 82, 82, .65), rgba(42, 42, 42, .48)); }
+.feedback-incorrect { background: linear-gradient(130deg, rgba(100, 58, 58, .52), rgba(48, 38, 38, .7)); }
+.feedback p { color: #dedede; }
+.key-hint kbd { border-color: rgba(230, 230, 230, .22); background: rgba(255, 255, 255, .06); color: #dedede; }
+.submit-button:disabled { background: #555; color: #c8c8c8; }
+.fresh-card { border-color: rgba(225, 225, 225, .16); background: linear-gradient(120deg, rgba(46, 46, 46, .9), rgba(27, 27, 27, .92)); }
+.fresh-icon { background: linear-gradient(145deg, rgba(246, 198, 73, .2), rgba(170, 170, 170, .1)); border-color: rgba(255, 224, 120, .28); }
+.fresh-copy h3 { color: #eeeeee; }
+.fresh-copy p, .fresh-eyebrow { color: #b7b7b7; }
+.notice { color: #e4d18e; }
+footer { border-top-color: rgba(225, 225, 225, .12); color: #a5a5a5; }
+.history-overlay { background: rgba(12, 12, 12, .82); }
+.history-modal { background: linear-gradient(145deg, rgba(45, 45, 45, .99), rgba(22, 22, 22, .99)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 28px 90px rgba(0, 0, 0, .6), 0 0 40px rgba(180, 180, 180, .06); }
+.history-caption, .history-empty p { color: #c0c0c0; }
+.history-close { border-color: rgba(230, 230, 230, .24); background: rgba(255, 255, 255, .05); color: #ededed; }
+.history-day { border-color: rgba(230, 230, 230, .12); background: rgba(245, 245, 245, .045); color: #e5e5e5; }
+.history-day small { color: #b5b5b5; }
+.history-count { background: rgba(230, 230, 230, .1); color: #eee; }
+.history-detail { border-color: rgba(230, 230, 230, .12); background: rgba(12, 12, 12, .3); }
+.history-detail-head { border-bottom-color: rgba(230, 230, 230, .12); }
+.history-detail-head h3, .history-questions p { color: #eeeeee; }
+.history-questions b { color: #e5cb78; }
+.history-questions li { border-bottom-color: rgba(230, 230, 230, .1); }
+.history-empty h3 { color: #ededed; }
+.cloud-account { border-color: rgba(230, 230, 230, .14); background: rgba(15, 15, 15, .42); }
+.cloud-account b, .cloud-account label { color: #f1e2b2; }
+.cloud-account p { color: #c0c0c0; }
+.cloud-signin-row input { border-color: rgba(230, 230, 230, .2); background: rgba(15, 15, 15, .8); color: #f0f0f0; }
+.cloud-action.secondary { border-color: rgba(230, 230, 230, .23); background: rgba(245, 245, 245, .06); color: #e1e1e1; }
