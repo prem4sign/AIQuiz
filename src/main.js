@@ -78,7 +78,7 @@ function render() {
       </section>
       <section class="workspace">
         <section class="quiz-panel" aria-live="polite">
-          ${question ? `<div class="quiz-top"><div class="session-label"><span class="session-dot"></span> ${state.replayMode ? "REPLAYING A SAVED SET" : "SHUFFLED ACROSS EVERY STREAM"} <span class="session-time">· &nbsp;~ 1 MIN</span></div><div class="quiz-top-controls"><div class="progress-label"><span>QUESTION</span><strong>${String(state.index + 1).padStart(2, "0")}</strong><span class="progress-slash">/</span><span>${String(questions.length).padStart(2, "0")}</span></div>${state.replayMode ? `<button class="exit-replay" id="exit-replay">Back to mixed quiz</button>` : ""}<button class="history-button" id="history-open"><span>◷</span> History</button></div></div>
+          ${question ? `<div class="quiz-top"><div class="session-label"><span class="session-dot"></span> ${state.replayMode ? "REPLAYING A SAVED SET" : "AI ROLE INTERVIEW PRACTICE"} <span class="session-time">· &nbsp;~ 1 MIN</span></div><div class="quiz-top-controls"><div class="progress-label"><span>QUESTION</span><strong>${String(state.index + 1).padStart(2, "0")}</strong><span class="progress-slash">/</span><span>${String(questions.length).padStart(2, "0")}</span></div>${state.replayMode ? `<button class="exit-replay" id="exit-replay">Back to mixed quiz</button>` : ""}<button class="history-button" id="history-open"><span>◷</span> History</button></div></div>
           <div class="progress-track"><div class="progress-fill" style="width:${percentage}%"></div></div>
           <div class="question-meta"><span class="meta-category">${question.topic}</span><span class="meta-period">${question.era}<span class="period-dot">&nbsp;·&nbsp;</span>${question.category}</span></div>
           <h2 class="question-text">${question.question}</h2>
@@ -89,7 +89,7 @@ function render() {
           ` : `<div class="empty-state"><span class="empty-icon">✳</span><h2>That's the set.</h2><p>You've made it through these questions. Change topics or start again to revisit what you learned.</p><button class="submit-button" id="restart">Start over <span>→</span></button></div>`}
         </section>
       </section>
-      <section class="fresh-card"><div class="fresh-icon">✳</div><div class="fresh-copy"><span class="fresh-eyebrow">THE FIELD IS ALWAYS MOVING</span><h3>Curious what's new?</h3><p>Make a fresh set of questions with AI, shaped around your current study path.</p></div><button id="generate" class="fresh-button"><span>Generate fresh questions</span><span class="fresh-arrow">↗</span></button></section>
+      <section class="fresh-card"><div class="fresh-icon">✳</div><div class="fresh-copy"><span class="fresh-eyebrow">PRACTICE FOR YOUR NEXT ROLE</span><h3>Ready for another interview round?</h3><p>Generate fresh questions across AI, machine learning, and automation roles.</p></div><button id="generate" class="fresh-button"><span>Generate fresh questions</span><span class="fresh-arrow">↗</span></button></section>
       <div class="notice" id="notice" role="status" aria-live="polite">${state.notice}</div>
       <footer><span>MADE FOR THE CURIOUS &nbsp;·&nbsp; YOUR KEY STAYS ON THE SERVER</span><span>FIELDNOTES <span class="footer-dot">●</span> AI / ML / AUTOMATION</span></footer>
       ${state.historyOpen ? historyMarkup() : ""}
