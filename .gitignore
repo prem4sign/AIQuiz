@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+.vercel/
+dev-server.log
+dev-server-error.log
