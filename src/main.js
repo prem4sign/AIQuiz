@@ -149,7 +149,7 @@ async function generateQuestions() {
   button.disabled = true; button.classList.add("loading"); button.querySelector("span:first-child").textContent = "Finding fresh questions…";
   state.notice = ""; notice.textContent = "";
   try {
-    const response = await fetch("/api/generate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ category: "Mixed AI, machine learning, modern AI, and automation", count: 8, avoid: state.pool.slice(-18).map((q) => q.question) }) });
+    const response = await fetch("/api/generate", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ category: "AI business implementation, value and ROI, machine learning, generative AI, automation, and production", count: 8, avoid: state.pool.slice(-18).map((q) => q.question) }) });
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || "Unable to generate questions right now.");
     if (!data.questions?.length) throw new Error("No questions came back. Please try again.");
